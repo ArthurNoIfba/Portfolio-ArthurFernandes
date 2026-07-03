@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-color: #0B0F19;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    background-color: #1E293B;
+    /*border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;*/
+    display: flex;
+    padding: 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+
+    max-width: 150px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #a1a09d;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: #F8FAFC;
+}
+
+#curriculo {
+    background-color: #38BDF8;
+    color: #1E293B;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+#curriculo:hover {
+    background-color: #818CF8;
+    color: #F8FAFC;
+    text-decoration: none;
+}
+
+#sobre {
+    color: #F8FAFC;
+    padding: 40px;
+    text-align: center;
+}
+
+#sobre h2 {
+    color: #94A3B8;
+    font-size: 32px;
+}
+
+#sobre h1 {
+    margin-bottom: 30px;
+    font-size: 48px;
+}
+
+#sobre div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    padding: 40px;
+}
+
+#sobre img {
+    padding: 15px;
+    max-width: 400px;
+    border: 2px solid #1E293B;
+    border-radius: 500px;
+}
+
+#sobre img:hover {
+    padding: 12px;
+    border: 2px solid #38BDF8;
+}
+
+#sobre p {
+    color: #94A3B8;
+    margin-right: 30px;
+}
+
+#projetos {
+    padding: 60px;
+    background-color: #ffffff;
+    color: #1E293B;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#projetos h2 {
+    text-align: center;
+    font-size: 32px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.caixa-projetos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 1px solid #1E293B;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.caixa-projetos:hover {
+    border: 2px solid #38BDF8;
+}
+
+.caixa-projetos img {
+    width: 100%;
+    max-width: 280px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.caixa-projetos p {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #000000;
+}
+
+#contato {
+    padding: 60px;
+}
+
+#contato h2 {
+    text-align: center;
+    font-size: 32px;
+    width: 100%;
+    margin-bottom: 35px;
+    color: #94A3B8;
+}
+
+#contato form {
+    margin: 0 auto;
+    max-width: 400px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 4px;
+    padding: 20px;
+}
+
+#contato form label {
+    display: block;
+    color: #F8FAFC;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#contato form input {
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgb(245, 98, 255);
+    border-radius: 4px;
+}
+
+#contato form textarea {
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 3px;
+    border: 1px solid rgb(245, 98, 255);
+    border-radius: 4px;
+}
+
+#contato form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #38BDF8;
+    font-weight: bold;
+    color: #1E293B
+}
+
+#contato form button:hover {
+    background-color: #818CF8;
+    color: #F8FAFC;
+    cursor: pointer;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1E293B;
+    color: #F8FAFC;
+    padding: 20px 30px;
+    text-align: right;
+}
+
+footer img {
+    width: 30px;
+}
+
+footer img:hover {
+    border: 2px solid #38BDF8;
+    border-radius: 500px;
+    padding: 2px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 20px;
+        justify-content: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #sobre {
+        padding: 30px 20px;
+    }
+
+    #sobre div {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0;
+    }
+
+    #sobre p {
+        margin: 35px 0 15px 0;
+    }
+
+    #sobre img {
+        order: -1;
+        max-width: 320px;
+    }
+
+    #projetos {
+        padding: 40px 30px;
+        gap: 20px;
+    }
+
+    .caixa-projetos {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .caixa-projetos img {
+        width: 100%;
+        min-width: 150px;
+        max-width: 280px;
+        height: 150px;
+        object-fit: contain;
+    }
+
+    #contato {
+        padding: 40px 30px;
+    }
+
+    #contato form {
+        margin-bottom: 10px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
